@@ -130,7 +130,7 @@ function scanDisplayCases(event) {
     if (String(levelBlock.getBlock().id) != "cobblemon:display_case") return
     let be = levelBlock.getEntity()
     if (be == null) return
-    if (!pokedex && be.hasAnyMatching(stack => stack.is("#cobblemon:pokedex"))) {
+    if (!pokedex && be.hasAnyMatching(stack => stack.hasTag("cobblemon:pokedex"))) {
       pokedex = true
     }
     PIKA_REGIONS.forEach(region => {

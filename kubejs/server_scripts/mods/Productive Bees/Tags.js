@@ -8,9 +8,11 @@ ServerEvents.tags('item', event => {
     event.add('functionalstorage:ignore_crafting_check', 'productivebees:obsidian_shard')
     event.add('megacells:compression_overrides', 'productivebees:obsidian_shard')
     event.add('productivebees:flowers/plastic', 'industrialforegoing:plastic')
+    event.add('productivebees:flowers/wither', 'productivefarming:wither_rose')
 })
 ServerEvents.tags('block', event => {
     event.add('c:storage_blocks/niter', '#c:storage_blocks/saltpeter')
+    event.add('productivebees:flowers/wither', 'productivefarming:wither_rose')
 })
 
 // This File has been authored by AllTheMods Staff, or a Community contributor for use in AllTheMods - AllTheMods 10.

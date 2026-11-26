@@ -124,8 +124,7 @@
 			}]
 			tasks: [{
 				id: "3EC2183E0E3ABC0E"
-				structure: "cobblemon:fossils/prehistoric_birch_tree"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 10.0d
 			y: -7.5d
@@ -143,8 +142,7 @@
 			}]
 			tasks: [{
 				id: "1CF85835843444F7"
-				structure: "cobblemon:fossils/prehistoric_dripstone_oasis"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 11.0d
 			y: -7.5d
@@ -162,8 +160,7 @@
 			}]
 			tasks: [{
 				id: "52FEB622BBC23196"
-				structure: "cobblemon:fossils/prehistoric_enhydro_agate"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 12.0d
 			y: -7.5d
@@ -181,8 +178,7 @@
 			}]
 			tasks: [{
 				id: "308578AF695D5315"
-				structure: "cobblemon:fossils/prehistoric_eroded_pillar"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 13.0d
 			y: -7.5d
@@ -200,8 +196,7 @@
 			}]
 			tasks: [{
 				id: "19A6F04680C7BEDD"
-				structure: "cobblemon:fossils/prehistoric_frozen_pond"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 14.0d
 			y: -7.5d
@@ -219,8 +214,7 @@
 			}]
 			tasks: [{
 				id: "7D7EA8E08231D7A5"
-				structure: "cobblemon:fossils/prehistoric_frozen_spike"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 15.0d
 			y: -7.5d
@@ -238,8 +232,7 @@
 			}]
 			tasks: [{
 				id: "519354800E543A31"
-				structure: "cobblemon:fossils/prehistoric_hydrothermal_vents"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 10.0d
 			y: -6.5d
@@ -257,8 +250,7 @@
 			}]
 			tasks: [{
 				id: "49C0D7AC4F3F79D2"
-				structure: "cobblemon:fossils/prehistoric_lush_den"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 11.0d
 			y: -6.5d
@@ -276,8 +268,7 @@
 			}]
 			tasks: [{
 				id: "6201B814119EEDCD"
-				structure: "cobblemon:fossils/prehistoric_mossy_pond"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 12.0d
 			y: -6.5d
@@ -295,8 +286,7 @@
 			}]
 			tasks: [{
 				id: "0379DB2D48F8AB8E"
-				structure: "cobblemon:fossils/prehistoric_mud_pit"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 13.0d
 			y: -6.5d
@@ -314,8 +304,7 @@
 			}]
 			tasks: [{
 				id: "146FBA0C4F4C3CBE"
-				structure: "cobblemon:fossils/prehistoric_oak_tree"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 14.0d
 			y: -6.5d
@@ -333,8 +322,7 @@
 			}]
 			tasks: [{
 				id: "1AB7BA37FF93CBFA"
-				structure: "cobblemon:fossils/prehistoric_powdered_deposit"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 15.0d
 			y: -6.5d
@@ -352,8 +340,7 @@
 			}]
 			tasks: [{
 				id: "33F719EA54B246B3"
-				structure: "cobblemon:fossils/prehistoric_preserved_skeleton"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 10.0d
 			y: -5.5d
@@ -371,8 +358,7 @@
 			}]
 			tasks: [{
 				id: "3EC426F1D78BCC3F"
-				structure: "cobblemon:fossils/prehistoric_rooted_pit"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 11.0d
 			y: -5.5d
@@ -390,8 +376,7 @@
 			}]
 			tasks: [{
 				id: "38DC13E31EDCFC29"
-				structure: "cobblemon:fossils/prehistoric_sandy_den"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 12.0d
 			y: -5.5d
@@ -409,8 +394,7 @@
 			}]
 			tasks: [{
 				id: "42F4BEFB288B0BDF"
-				structure: "cobblemon:fossils/prehistoric_spruce_tree"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 13.0d
 			y: -5.5d
@@ -428,8 +412,7 @@
 			}]
 			tasks: [{
 				id: "38FADF493990E326"
-				structure: "cobblemon:fossils/prehistoric_submerged_impact"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 14.0d
 			y: -5.5d
@@ -447,8 +430,7 @@
 			}]
 			tasks: [{
 				id: "4459D350D850672B"
-				structure: "cobblemon:fossils/prehistoric_submerged_spike"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 15.0d
 			y: -5.5d
@@ -466,8 +448,7 @@
 			}]
 			tasks: [{
 				id: "5AF8393AD5F276E2"
-				structure: "cobblemon:fossils/prehistoric_sunscorched_den"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 10.5d
 			y: -4.5d
@@ -485,8 +466,7 @@
 			}]
 			tasks: [{
 				id: "08955024D52C53B2"
-				structure: "cobblemon:fossils/prehistoric_sunscorched_remains"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 11.5d
 			y: -4.5d
@@ -504,8 +484,7 @@
 			}]
 			tasks: [{
 				id: "21BAC8843D7DB422"
-				structure: "cobblemon:fossils/prehistoric_suspicious_mound"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 12.5d
 			y: -4.5d
@@ -523,8 +502,7 @@
 			}]
 			tasks: [{
 				id: "1D9E47D454EF8255"
-				structure: "cobblemon:fossils/prehistoric_underwater_fissure"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 13.5d
 			y: -4.5d
@@ -542,8 +520,7 @@
 			}]
 			tasks: [{
 				id: "7342CFD7B7611AC5"
-				structure: "cobblemon:fossils/prehistoric_vibrant_hydrothermal_vents"
-				type: "structure"
+				type: "custom"
 			}]
 			x: 14.5d
 			y: -4.5d
