@@ -138,6 +138,7 @@
 		enabled = true
 		#Leads can be tied to ropes
 		lead_knots = true
+		broken_by_arrows = true
 
 	[functional.jar]
 		enabled = true
@@ -682,9 +683,6 @@
 		#Quivers and lunch baskets cycle to the next slot
 		carousel = true
 
-	[tools.orichalcum]
-		enabled = true
-
 [general]
 	#Enable Creative Tab
 	creative_tab = false
@@ -822,7 +820,7 @@
 		mud_ball_duration = 600
 
 	[tweaks.ai_tweaks]
-		#Allows pillagers to use cannon boats. Add more entities to the 'supplementaries:can_use_cannon_boat' tag to allow them to use cannon boats as well
+		#Allows pillagers to use cannon boats. Add more entities to the 'supplementaries:can_use_cannon_boats' tag to allow them to use cannon boats as well
 		pillagers_use_cannon_boats = true
 		#Allows mobs (like raiders and endermen) to dismount from boats when on land. Add more entities to the 'supplementaries:can_dismount_boats' tag to allow them to dismount as well
 		smart_boat_dismount = true

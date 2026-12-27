@@ -50,6 +50,8 @@ removeMinecartWithChest = true
 	remote_placer = false
 	#adv_pump Default: true
 	adv_pump = true
+	#solid_fuel_quarry Default: true
+	solid_fuel_quarry = true
 
 	[powerMap.advQuarry]
 		#maxEnergy. Default: 50000,000000, Min: 0,0, Max: 10000000000,0
@@ -108,3 +110,17 @@ removeMinecartWithChest = true
 		baseEnergyLevel1 = 80.0
 		#baseEnergyLevel2. Default: 50,000000, Min: 0,0, Max: 10000000000,0
 		baseEnergyLevel2 = 50.0
+
+	[powerMap.solidFuelQuarry]
+		#maxEnergy. Default: 1000,000000, Min: 0,0, Max: 10000000000,0
+		maxEnergy = 1000.0
+		#breakBlockBase. Default: 25,000000, Min: 0,0, Max: 10000000000,0
+		breakBlockBase = 25.0
+		#moveHeadBase. Default: 1,000000, Min: 0,0, Max: 10000000000,0
+		moveHeadBase = 1.0
+		#makeFrame. Default: 15,000000, Min: 0,0, Max: 10000000000,0
+		makeFrame = 15.0
+		#breakBlockFluid. Default: 125,000000, Min: 0,0, Max: 10000000000,0
+		breakBlockFluid = 125.0
+		#generationSpeed. Default: 2,000000, Min: 0,0, Max: 10000000000,0
+		generationSpeed = 2.0

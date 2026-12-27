@@ -53,6 +53,10 @@
 	invertLecternScrolling = false
 	#Whether the Selection HUD is toggled or held
 	toggleSelectionHUD = true
+	#Offsets the spellbook in first person view
+	# Default: 5
+	# Range: 0 ~ 5
+	ySpellbook = 5
 
 #Misc
 [misc]

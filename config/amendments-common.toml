@@ -161,6 +161,14 @@
 		#Makes bubble columns to extend up through grate like blocks (amendments:bubble_column_passable tag)
 		bubble_column_grates = true
 
+	[misc.smart_pickup_persistence]
+		#Mobs that pick up items stay for a while instead of forever. Tags amendments:persistent_on_pickup (entities) and amendments:keeps_mob_persistent (items) keep the vanilla behavior
+		enabled = true
+		#Seconds a loaded mob can't despawn for after picking something up
+		# Default: 600
+		# Range: 0 ~ 36000
+		timer = 600
+
 [connections]
 	#Makes fences connect to walls, panes and iron bars
 	fences_to_walls_and_bars = true

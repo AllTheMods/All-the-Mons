@@ -165,13 +165,13 @@
     "curseForgeHash": 2233877175,
     "modrinthHash": "9e21df08231fe3c2075b5c5f4151f662dd9e22d2"
   },
-  "allthemons-1.1.4.jar": {
-    "jarName": "allthemons-1.1.4.jar",
+  "allthemons-1.1.5.jar": {
+    "jarName": "allthemons-1.1.5.jar",
     "modId": "allthemons",
     "name": "All The Mons",
-    "version": "1.1.4",
-    "curseForgeHash": 1253114796,
-    "modrinthHash": "9dfccd9c9c106f7328ba3ebaa8f02c95c828f213"
+    "version": "1.1.5",
+    "curseForgeHash": 621898028,
+    "modrinthHash": "c7c4f41547f357835a37a3468fb523520ef40b6f"
   },
   "alltheores-3.2.0_neoforge_1.21.1.jar": {
     "jarName": "alltheores-3.2.0_neoforge_1.21.1.jar",
