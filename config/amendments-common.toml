@@ -131,11 +131,11 @@
 
 	[misc.treading_water_swim]
 		#Holding jump in water keeps players at the surface with their head out instead of bobbing up and down
-		surface_swimming = true
+		surface_swimming = false
 		#Float at the surface automatically, without holding jump. Sneak to dive
 		surface_auto_float = false
 		#Makes players able to only push themselves up in water when they deep enough in water up to their chest or next to a ledge
-		water_jump_needs_depth = true
+		water_jump_needs_depth = false
 
 	[misc.container_pickup]
 		#Makes oicked up items go straight into a container held in your offhand (like bundle or shulker). Tag amendments:held_pickup_blacklist
