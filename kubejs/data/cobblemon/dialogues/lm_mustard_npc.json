@@ -1,0 +1,114 @@
+{
+    "initializationAction": [
+        "q.dialogue.set_page(!q.npc.config.toggle_battle_repeat && q.player.get_npc_variable(q.npc, 'defeated') ? 'defeated' : 'battle_select');"
+    ],
+    "speakers": {
+        "npc": {
+            "name": {
+                "type": "expression",
+                "expression": "q.npc.name"
+            },
+            "face": "q.npc.face();"
+        },
+        "player": {
+            "face": "q.player.face();",
+            "name": {
+                "type": "expression",
+                "expression": "q.player.username"
+            }
+        }
+    },
+    "pages": [
+        {
+            "id": "battle_select",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.run_script('cobblemon:lm_mustard_greet');"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Battle",
+                        "value": "battle_true",
+                        "isVisible": "q.player.main_held_item.is_of('cobblemon:scroll_of_darkness') || q.player.main_held_item.is_of('cobblemon:scroll_of_waters')",
+                        "isSelectable": "q.player.main_held_item.is_of('cobblemon:scroll_of_darkness') || q.player.main_held_item.is_of('cobblemon:scroll_of_waters')",
+                        "action": [
+                            "q.dialogue.close();",
+                            "v.battle = q.npc.start_battle(q.player, 'double');"
+                        ]
+                    },
+                    {
+                        "text": "Battle",
+                        "value": "battle_false",
+                        "isVisible": "!(q.player.main_held_item.is_of('cobblemon:scroll_of_darkness') || q.player.main_held_item.is_of('cobblemon:scroll_of_waters'))",
+                        "isSelectable": "!(q.player.main_held_item.is_of('cobblemon:scroll_of_darkness') || q.player.main_held_item.is_of('cobblemon:scroll_of_waters'))",
+                        "action": "q.dialogue.set_page('req_not_met');"
+                    },
+                    {
+                        "text": "Chat",
+                        "value": "chat",
+                        "action": "q.dialogue.set_page('battle_chat');"
+                    },
+                    {
+                        "text": "Leave",
+                        "value": "leave",
+                        "action": "q.dialogue.close();"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "battle_chat",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.run_script('cobblemon:lm_mustard_battle_chat');"
+                }
+            ],
+            "input": {
+                "type": "option",
+                "vertical": false,
+                "options": [
+                    {
+                        "text": "Return",
+                        "value": "return",
+                        "action": "q.dialogue.set_page('battle_select');"
+                    },
+                    {
+                        "text": "Leave",
+                        "value": "leave",
+                        "action": "q.dialogue.close();"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "req_not_met",
+            "speaker": "npc",
+            "lines": [
+                "§8§oYou're not ready to face me yet!\n",
+                "§8§oProve of your strength first.\n",
+                "§8§oCome back with a scroll from one\n",
+                "§8§oof the towers to show me your mettle"
+            ],
+            "input": "q.dialogue.close();"
+        },
+        {
+            "id": "defeated",
+            "speaker": "npc",
+            "lines": [
+                {
+                    "type": "expression",
+                    "expression": "q.run_script('cobblemon:lm_mustard_defeated_chat');"
+                }
+            ],
+            "input": "q.dialogue.close();"
+        }
+    ]
+}

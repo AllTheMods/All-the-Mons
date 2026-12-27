@@ -1,0 +1,17 @@
+(q.player.party.highest_level > 55) ? (t.pokemon_level=55): ((q.player.party.highest_level > 35) ? (t.pokemon_level=q.player.party.highest_level) : (t.pokemon_level = 35));
+
+t.1 = 'psyduck nature=modest ability=swift_swim special_attack_iv=31 min_perfect_ivs=3 hp_ev=0 special_attack_ev=252 defence_ev=0 special_defence_ev=4 speed_ev=252 helditem=cobblemon:life_orb moves=hydropump,icebeam,vacuumwave,flipturn tera_type=water level=' + (t.pokemon_level-1);
+
+t.2 = 'tyrogue nature=adamant ability=guts attack_iv=31 min_perfect_ivs=2 hp_ev=212 attack_ev=252 defence_ev=0 special_defence_ev=0 speed_ev=444 helditem=cobblemon:flame_orb moves=machpunch,fakeout,facade,lowkick tera_type=dark level=' + (t.pokemon_level-2);
+
+t.4 = 'azurill nature=adamant ability=thick_fat min_perfect_ivs=2 hp_ev=4 special_attack_ev=0 attack_ev=0 defence_ev=252 special_defence_ev=252 speed_ev=0 helditem=cobblemon:sitrus_berry moves=faketears,lightscreen,encore,raindance tera_type=grass level=' + (t.pokemon_level-3);
+t.5 = 'krabby nature=jolly ability=sheer_force attack_iv=31 min_perfect_ivs=2 hp_ev=0 attack_ev=252 defence_ev=4 special_defence_ev=0 speed_ev=252 helditem=cobblemon:choice_band moves=crabhammer,liquidation,rockslide,dig tera_type=steel level=' + (t.pokemon_level-3);
+
+t.6 = 'poliwag nature=impish ability=swift_swim attack_iv=31 min_perfect_ivs=3 hp_ev=252 attack_ev=0 defence_ev=160 special_defence_ev=0 speed_ev=96 helditem=cobblemon:eviolite moves=lowkick,waterfall,haze,protect tera_type=electric level=' + (t.pokemon_level);
+
+q.party.add_by_properties(t.1);
+q.party.add_by_properties(t.2);
+t.result2 = q.random(t.4, t.5);
+q.party.add_by_properties(t.result2);
+q.party.add_by_properties(t.6);
+return true;
