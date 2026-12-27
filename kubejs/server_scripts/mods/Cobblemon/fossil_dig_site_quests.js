@@ -26,11 +26,13 @@ let fossilDigSiteTasks = {
   "prehistoric_vibrant_hydrothermal_vents": "7342CFD7B7611AC5"
 }
 
+let fossilBrushableBlocks = ['minecraft:suspicious_sand', 'minecraft:suspicious_gravel', 'lootr:suspicious_sand', 'lootr:suspicious_gravel']
+
 BlockEvents.rightClicked(event => {
   if (event.level.isClientSide()) return
   if (!event.item.hasTag('c:tools/brush')) return
   let blockId = String(event.block.id)
-  if (blockId != 'minecraft:suspicious_sand' && blockId != 'minecraft:suspicious_gravel') return
+  if (fossilBrushableBlocks.indexOf(blockId) < 0) return
   let data = event.block.entityData
   if (data == null || !data.contains('LootTable')) return
   let lootTable = String(data.getString('LootTable'))
