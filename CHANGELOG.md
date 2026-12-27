@@ -4,6 +4,7 @@
 In-depth changelog of the new versions of the pack.
 
 _Note: use some browser extension like [Markdown Viewer](https://chromewebstore.google.com/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk) if changelog is too big._
+## 📦 [2.3.0] - 🗓️ 2026-12-27
 ## 📦 [2.2.1] - 🗓️ 2026-11-29
 ## 📦 [2.2.0] - 🗓️ 2026-11-26
 ## 📦 [2.1.0] - 🗓️ 2026-11-15
@@ -58,3 +59,4 @@ _Note: use some browser extension like [Markdown Viewer](https://chromewebstore.
 [2.1.0]: ./changelogs/CHANGELOG-All%20The%20Mons-2.0.1-2.1.0.md
 [2.2.0]: ./changelogs/CHANGELOG-All%20The%20Mons-2.1.0-2.2.0.md
 [2.2.1]: ./changelogs/CHANGELOG-All%20The%20Mons-2.2.0-2.2.1.md
+[2.3.0]: ./changelogs/CHANGELOG-All%20The%20Mons-2.2.1-2.3.0.md
